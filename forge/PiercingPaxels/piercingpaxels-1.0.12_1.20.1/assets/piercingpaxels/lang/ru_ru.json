@@ -1,0 +1,48 @@
+{
+  "itemGroup.piercingPaxels": "Пробивающие мультиинструменты",
+  "piercingpaxels.container.paxel": "Мультиинструмент",
+  
+  "item.piercingpaxels.wooden_paxel": "Деревянный мультиинструмент",
+  "item.piercingpaxels.stone_paxel": "Каменный мультиинструмент",
+  "item.piercingpaxels.iron_paxel": "Железный мультиинструмент",
+  "item.piercingpaxels.golden_paxel": "Золотой мультиинструмент",
+  "item.piercingpaxels.diamond_paxel": "Алмазный мультиинструмент",
+  "item.piercingpaxels.netherite_paxel": "Незеритовый мультиинструмент",
+  "item.piercingpaxels.netherite_paxel_upgrade_kit": "Набор улучшения до незерита",
+  "item.piercingpaxels.active_wall": "Способность 3x3",
+  "item.piercingpaxels.active_tunnel": "Способность «Тоннель»",
+  "item.piercingpaxels.active_hole": "Способность «Шахта»",
+  "item.piercingpaxels.passive_smelt": "Улучшение «Автоплавка»",
+  "item.piercingpaxels.passive_silence": "Улучшение «Бесшумность»",
+  "item.piercingpaxels.passive_vacuum": "Улучшение «Вакуум»",
+  "item.piercingpaxels.usage_axe": "Улучшение «Окорка»",
+  "item.piercingpaxels.usage_shovel": "Улучшение «Мощение»",
+  "item.piercingpaxels.usage_hoe": "Улучшение «Вспашка»",
+  "item.piercingpaxels.upgrade_restoration": "Улучшение «Восстановление»",
+  "item.piercingpaxels.upgrade_unbreakable": "Улучшение «Несокрушимость»",
+  
+  "item.piercingpaxels.tr_bronze_paxel": "Бронзовый мультиинструмент",
+  "item.piercingpaxels.tr_ruby_paxel": "Рубиновый мультиинструмент",
+  "item.piercingpaxels.tr_sapphire_paxel": "Сапфировый мультиинструмент",
+  "item.piercingpaxels.tr_peridot_paxel": "Перидотовый мультиинструмент",
+  "item.piercingpaxels.tr_basic_drack": "Базовый дрэк",
+  "item.piercingpaxels.tr_advanced_drack": "Продвинутый дрэк",
+  "item.piercingpaxels.tr_industrial_drack": "Индустриальный дрэк",
+  "item.piercingpaxels.tr_basic_upgrade_kit": "Базовый набор улучшений",
+  "item.piercingpaxels.tr_advanced_upgrade_kit": "Продвинутый набор улучшений",
+  "item.piercingpaxels.tr_industrial_upgrade_kit": "Индустриальный набор улучшений",
+  "item.piercingpaxels.tr_basic_drack_upgrade_kit": "Набор улучшения до базового дрэка",
+  "item.piercingpaxels.tr_advanced_drack_upgrade_kit": "Набор улучшения до продвинутого дрэка",
+  "item.piercingpaxels.tr_industrial_drack_upgrade_kit": "Набор улучшения до индустриального дрэка",
+  "item.piercingpaxels.tr_usage_treetap": "Улучшение «Подсочка»",
+  
+  "item.piercingpaxels.soul_steel_paxel": "Мультиинструмент из душевной стали",
+  
+  "item.piercingpaxels.paxel.empty_tooltip": "Используйте, приседая, чтобы открыть улучшения",
+  "tag.piercingpaxels.mineable/paxel": "Добывается мультиинструментом",
+  "tag.piercingpaxels.actives": "Активные улучшения мультиинструмента",
+  "tag.piercingpaxels.passives": "Пассивные улучшения мультиинструмента",
+  "tag.piercingpaxels.usages": "Улучшения применения мультиинструмента",
+  
+  "piercingpaxels.forge": "Недоступно на Forge"
+}
